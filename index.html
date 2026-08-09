@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0d">
+<title>ETS Akif Fast Food — Menu</title>
+<meta name="description" content="Menu numérique de ETS Akif Fast Food, Agoè.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-orb orb-red"></div><div class="hero-orb orb-yellow"></div><div class="hero-orb orb-blue"></div>
+  <img src="assets/logo-akif.jpg" alt="Logo ETS Akif Fast Food" class="logo">
+  <div class="brand">
+    <div class="eyebrow">ETS AKIF</div>
+    <h1>FAST FOOD</h1>
+    <p>Chez Akif, <strong>tu manges tu kiffe</strong></p>
+  </div>
+  <div class="location">Entre l’échangeur et Filoparc · Agoè</div>
+</header>
+
+<main>
+  <section class="welcome">
+    <p class="kicker">MENU NUMÉRIQUE</p>
+    <h2>Choisis ton envie 🔥</h2>
+    <p class="muted">Découvre nos catégories et nos prix en FCFA.</p>
+    <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Rechercher un plat..." aria-label="Rechercher un plat"></div>
+  </section>
+
+  <nav id="tabs" class="tabs" aria-label="Catégories"></nav>
+  <section id="menu" class="menu-grid"></section>
+  <div id="empty" class="empty" hidden>Aucun plat ne correspond à votre recherche.</div>
+</main>
+
+<footer>
+  <div class="footer-brand">AKIF <span>FAST FOOD</span></div>
+  <p>Entre l’échangeur et Filoparc · Agoè</p>
+  <a href="tel:90314863">☎ 90 31 48 63</a>
+  <small>Chez Akif, tu manges tu kiffe · Prix en FCFA</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
