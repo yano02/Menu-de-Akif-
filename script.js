@@ -1,4 +1,4 @@
-const img={burger:"assets/burger.jpg",wrap:"assets/wrap.jpg",chicken:"assets/chicken.jpg",sandwich:"assets/sandwich.jpg",fries:"assets/fries.jpg",drinks:"assets/drinks.jpg"};
+const img={burger:"burger.jpg",wrap:"wrap.jpg",chicken:"chicken.jpg",sandwich:"sandwich.jpg",fries:"fries.jpg",drinks:"drinks.jpg"};
 const menu=[
 {cat:"Combinaisons",image:img.burger,tag:"Nos formules",items:[
 ["Shawarma poulet + Frite + Coca","2 500"],["Shawarma viande + Frite + Coca","2 500"],["Sandwich brochette + Frite + Coca","2 500"],["Sandwich Kafta + Frite + Coca","2 500"],["Hamburger + Frite + Coca","2 500"],["Chicken burger + Frite + Coca","2 500"],["Cheese burger + Frite + Coca","3 000"],["Big Burger + Frite + Coca","3 500"],["Double Cheese + Frite + Coca","4 000"],["Plat Brochette + Frite + Coca","4 500"],["Plat Kafta + Frite + Coca","4 500"],["Plat Tawouk Brochette + Frite + Coca","4 500"]]},
